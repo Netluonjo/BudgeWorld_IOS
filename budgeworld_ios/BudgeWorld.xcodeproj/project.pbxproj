@@ -1,0 +1,445 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B10100012C9F000100000001 /* BudgeWorldApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10200012C9F000100000001 /* BudgeWorldApp.swift */; };
+		B10100022C9F000100000001 /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10200022C9F000100000001 /* AppColors.swift */; };
+		B10100032C9F000100000001 /* SoundManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10200032C9F000100000001 /* SoundManager.swift */; };
+		B10100042C9F000100000001 /* GameDataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10200042C9F000100000001 /* GameDataManager.swift */; };
+		B10100052C9F000100000001 /* StarBadgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10200052C9F000100000001 /* StarBadgeView.swift */; };
+		B10100062C9F000100000001 /* CelebrationOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10200062C9F000100000001 /* CelebrationOverlay.swift */; };
+		B10100072C9F000100000001 /* WorldHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10200072C9F000100000001 /* WorldHubView.swift */; };
+		B10100082C9F000100000001 /* TracingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10200082C9F000100000001 /* TracingView.swift */; };
+		B10100092C9F000100000001 /* ColoringView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10200092C9F000100000001 /* ColoringView.swift */; };
+		B101000A2C9F000100000001 /* DressUpMannequinView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B102000A2C9F000100000001 /* DressUpMannequinView.swift */; };
+		B101000B2C9F000100000001 /* DressUpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B102000B2C9F000100000001 /* DressUpView.swift */; };
+		B101000C2C9F000100000001 /* PlayroomView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B102000C2C9F000100000001 /* PlayroomView.swift */; };
+		B101000D2C9F000100000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B102000D2C9F000100000001 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B10000012C9F000100000001 /* BudgeWorld.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BudgeWorld.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10200012C9F000100000001 /* BudgeWorldApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgeWorldApp.swift; sourceTree = "<group>"; };
+		B10200022C9F000100000001 /* AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColors.swift; sourceTree = "<group>"; };
+		B10200032C9F000100000001 /* SoundManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundManager.swift; sourceTree = "<group>"; };
+		B10200042C9F000100000001 /* GameDataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameDataManager.swift; sourceTree = "<group>"; };
+		B10200052C9F000100000001 /* StarBadgeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarBadgeView.swift; sourceTree = "<group>"; };
+		B10200062C9F000100000001 /* CelebrationOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CelebrationOverlay.swift; sourceTree = "<group>"; };
+		B10200072C9F000100000001 /* WorldHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorldHubView.swift; sourceTree = "<group>"; };
+		B10200082C9F000100000001 /* TracingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TracingView.swift; sourceTree = "<group>"; };
+		B10200092C9F000100000001 /* ColoringView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColoringView.swift; sourceTree = "<group>"; };
+		B102000A2C9F000100000001 /* DressUpMannequinView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DressUpMannequinView.swift; sourceTree = "<group>"; };
+		B102000B2C9F000100000001 /* DressUpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DressUpView.swift; sourceTree = "<group>"; };
+		B102000C2C9F000100000001 /* PlayroomView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayroomView.swift; sourceTree = "<group>"; };
+		B102000D2C9F000100000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B102000E2C9F000100000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B10400012C9F000100000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B10500012C9F000100000001 = {
+			isa = PBXGroup;
+			children = (
+				B10500022C9F000100000001 /* BudgeWorld */,
+				B105000B2C9F000100000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B10500022C9F000100000001 /* BudgeWorld */ = {
+			isa = PBXGroup;
+			children = (
+				B10200012C9F000100000001 /* BudgeWorldApp.swift */,
+				B102000E2C9F000100000001 /* Info.plist */,
+				B102000D2C9F000100000001 /* Assets.xcassets */,
+				B10500032C9F000100000001 /* Theme */,
+				B10500042C9F000100000001 /* Services */,
+				B10500052C9F000100000001 /* Views */,
+			);
+			path = BudgeWorld;
+			sourceTree = "<group>";
+		};
+		B10500032C9F000100000001 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				B10200022C9F000100000001 /* AppColors.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		B10500042C9F000100000001 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B10200032C9F000100000001 /* SoundManager.swift */,
+				B10200042C9F000100000001 /* GameDataManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		B10500052C9F000100000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B10500062C9F000100000001 /* Common */,
+				B10500072C9F000100000001 /* Hub */,
+				B10500082C9F000100000001 /* Tracing */,
+				B10500092C9F000100000001 /* Coloring */,
+				B105000A2C9F000100000001 /* DressUp */,
+				B105000C2C9F000100000001 /* Playroom */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B10500062C9F000100000001 /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				B10200052C9F000100000001 /* StarBadgeView.swift */,
+				B10200062C9F000100000001 /* CelebrationOverlay.swift */,
+			);
+			path = Common;
+			sourceTree = "<group>";
+		};
+		B10500072C9F000100000001 /* Hub */ = {
+			isa = PBXGroup;
+			children = (
+				B10200072C9F000100000001 /* WorldHubView.swift */,
+			);
+			path = Hub;
+			sourceTree = "<group>";
+		};
+		B10500082C9F000100000001 /* Tracing */ = {
+			isa = PBXGroup;
+			children = (
+				B10200082C9F000100000001 /* TracingView.swift */,
+			);
+			path = Tracing;
+			sourceTree = "<group>";
+		};
+		B10500092C9F000100000001 /* Coloring */ = {
+			isa = PBXGroup;
+			children = (
+				B10200092C9F000100000001 /* ColoringView.swift */,
+			);
+			path = Coloring;
+			sourceTree = "<group>";
+		};
+		B105000A2C9F000100000001 /* DressUp */ = {
+			isa = PBXGroup;
+			children = (
+				B102000A2C9F000100000001 /* DressUpMannequinView.swift */,
+				B102000B2C9F000100000001 /* DressUpView.swift */,
+			);
+			path = DressUp;
+			sourceTree = "<group>";
+		};
+		B105000C2C9F000100000001 /* Playroom */ = {
+			isa = PBXGroup;
+			children = (
+				B102000C2C9F000100000001 /* PlayroomView.swift */,
+			);
+			path = Playroom;
+			sourceTree = "<group>";
+		};
+		B105000B2C9F000100000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B10000012C9F000100000001 /* BudgeWorld.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B10600012C9F000100000001 /* BudgeWorld */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B10700012C9F000100000001 /* Build configuration list for PBXNativeTarget "BudgeWorld" */;
+			buildPhases = (
+				B10800012C9F000100000001 /* Sources */,
+				B10400012C9F000100000001 /* Frameworks */,
+				B10900012C9F000100000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BudgeWorld;
+			productName = BudgeWorld;
+			productReference = B10000012C9F000100000001 /* BudgeWorld.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B10A00012C9F000100000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					B10600012C9F000100000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = B10700022C9F000100000001 /* Build configuration list for PBXProject "BudgeWorld" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				vi,
+				Base,
+			);
+			mainGroup = B10500012C9F000100000001;
+			productRefGroup = B105000B2C9F000100000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B10600012C9F000100000001 /* BudgeWorld */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B10900012C9F000100000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B101000D2C9F000100000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B10800012C9F000100000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10100012C9F000100000001 /* BudgeWorldApp.swift in Sources */,
+				B10100022C9F000100000001 /* AppColors.swift in Sources */,
+				B10100032C9F000100000001 /* SoundManager.swift in Sources */,
+				B10100042C9F000100000001 /* GameDataManager.swift in Sources */,
+				B10100052C9F000100000001 /* StarBadgeView.swift in Sources */,
+				B10100062C9F000100000001 /* CelebrationOverlay.swift in Sources */,
+				B10100072C9F000100000001 /* WorldHubView.swift in Sources */,
+				B10100082C9F000100000001 /* TracingView.swift in Sources */,
+				B10100092C9F000100000001 /* ColoringView.swift in Sources */,
+				B101000A2C9F000100000001 /* DressUpMannequinView.swift in Sources */,
+				B101000B2C9F000100000001 /* DressUpView.swift in Sources */,
+				B101000C2C9F000100000001 /* PlayroomView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B10B00012C9F000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDEFINED_VARIABLES = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B10B00022C9F000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDEFINED_VARIABLES = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = "wholemodule";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B10B00032C9F000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BudgeWorld/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Budge World";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.budgeworld.learningfun.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B10B00042C9F000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BudgeWorld/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Budge World";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.budgeworld.learningfun.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B10700012C9F000100000001 /* Build configuration list for PBXNativeTarget "BudgeWorld" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B10B00032C9F000100000001 /* Debug */,
+				B10B00042C9F000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B10700022C9F000100000001 /* Build configuration list for PBXProject "BudgeWorld" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B10B00012C9F000100000001 /* Debug */,
+				B10B00022C9F000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B10A00012C9F000100000001 /* Project object */;
+}
