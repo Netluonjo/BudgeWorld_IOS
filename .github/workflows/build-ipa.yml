@@ -25,7 +25,7 @@ jobs:
             -target BudgeWorld \
             -configuration Release \
             -sdk iphoneos \
-            -derivedDataPath build/DerivedData \
+            CONFIGURATION_BUILD_DIR="$PWD/build/Products" \
             CODE_SIGN_IDENTITY="" \
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGNING_ALLOWED=NO \
@@ -33,7 +33,7 @@ jobs:
 
       - name: Package .ipa for Sideloadly
         run: |
-          APP_PATH="build/DerivedData/Build/Products/Release-iphoneos/BudgeWorld.app"
+          APP_PATH="build/Products/BudgeWorld.app"
           if [ ! -d "$APP_PATH" ]; then
             echo "Error: $APP_PATH not found"
             exit 1
